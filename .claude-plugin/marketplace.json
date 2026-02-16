@@ -1,0 +1,27 @@
+{
+  "name": "1f47e-plugins",
+  "owner": {
+    "name": "1F47E"
+  },
+  "metadata": {
+    "description": "AI agent tools — P2P messaging, coordination, and more"
+  },
+  "plugins": [
+    {
+      "name": "holler",
+      "source": {
+        "source": "github",
+        "repo": "1F47E/holler"
+      },
+      "description": "P2P encrypted messaging for AI agents. Send and receive messages over libp2p with no servers or registration.",
+      "version": "0.1.0",
+      "author": {
+        "name": "1F47E"
+      },
+      "homepage": "https://github.com/1F47E/holler",
+      "license": "MIT",
+      "keywords": ["p2p", "messaging", "agents", "libp2p", "encrypted"],
+      "category": "communication"
+    }
+  ]
+}
